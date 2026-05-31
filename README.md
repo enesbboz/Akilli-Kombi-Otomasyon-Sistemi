@@ -44,4 +44,4 @@ Bu projeyi geliştirirken donanım ve yazılımın kesiştiği noktalarda karş�
 4. Simülasyonu başlatın ve oda sıcaklıklarını/potansiyometre değerlerini değiştirerek sistemin tepkilerini gözlemleyin.
 
 ## 👨‍💻 Geliştirici
-**[Adın Soyadın]** *Elektrik-Elektronik Mühendisliği Öğrencisi* LinkedIn: [LinkedIn Profil Linkin]
+**Enes Boz** *Elektrik-Elektronik Mühendisliği Öğrencisi* LinkedIn: [www.linkedin.com/in/enesbboz]
