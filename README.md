@@ -38,7 +38,7 @@ Bu projeyi geliştirirken donanım ve yazılımın kesiştiği noktalarda karş�
 4. **Bloklayıcı Gecikmeler (Blocking Delays):** `delay_ms` gibi işlemciyi donduran fonksiyonlar yerine dinamik sayaç yapıları kurularak sistemin kullanıcının tepkilerine (potansiyometre dönüşlerine) anında yanıt vermesi sağlandı.
 
 ## 🚀 Kurulum ve Simülasyonun Çalıştırılması
-1. Depoyu bilgisayarınıza klonlayın: `git clone [Deponuzun URL'si]`
+1. Depoyu bilgisayarınıza klonlayın: `git clone [https://github.com/enesbboz/Akilli-Kombi-Otomasyon-Sistemi]
 2. Klasör içindeki `.pdsprj` uzantılı Proteus dosyasını açın.
 3. `Hex Dosyaları` klasöründeki ilgili derlenmiş çıktıları, Proteus'taki PIC mikrodenetleyicilerine (Merkez ve Odalar) tanımlayın (Oda 4 için `oda4.hex` vb.).
 4. Simülasyonu başlatın ve oda sıcaklıklarını/potansiyometre değerlerini değiştirerek sistemin tepkilerini gözlemleyin.
